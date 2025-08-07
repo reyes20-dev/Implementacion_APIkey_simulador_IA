@@ -1,0 +1,1 @@
+recuerda crear una variable de entorno y activarla para poder ejecutar el proyecto
